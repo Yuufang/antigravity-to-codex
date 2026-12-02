@@ -1,0 +1,12 @@
+{
+  "name": "antigravity-to-codex",
+  "displayName": "Antigravity to Codex",
+  "version": "1.0.0",
+  "description": "Drive live Codex Desktop (GPT) threads directly from Antigravity via codex queue — watch live, take over anytime, and automatically return results and status.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "列出我最近活跃的 Codex 桌面会话",
+    "把当前任务派发到我打开的 Codex 桌面窗口并等待结果回传",
+    "同步一下 Codex 桌面会话里的最新进展和结论"
+  ]
+}

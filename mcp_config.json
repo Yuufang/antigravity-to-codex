@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "bridge": {
+      "command": "python3",
+      "args": [
+        "${PLUGIN_ROOT}/server.py"
+      ],
+      "env": {
+        "ANTIGRAVITY_TO_CODEX_WAIT_SECONDS": "180",
+        "ANTIGRAVITY_TO_CODEX_PREFIX": "【AGY】"
+      }
+    }
+  }
+}
